@@ -4,7 +4,8 @@ linters:
   default: all
   disable:
     - depguard       # no dependency allowlist needed for a library
-    - exhaustruct    # requiring all struct fields is impractical for XML types
+    - exhaustruct    # deprecated alias, still enabled by default: all
+    - exhaustruct_v5 # requiring all struct fields is impractical for XML types
     - gomodguard     # deprecated; no module-allowlist policy configured here
     - ireturn        # returning interfaces (Message) is the intended design
     - maintidx       # maintainability index penalises table-driven tests
