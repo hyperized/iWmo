@@ -11,8 +11,8 @@ import (
 // error from MarshalXML. Used to exercise the error path in Encode.
 type badMsg struct{}
 
-func (b *badMsg) MessageType() string                                       { return "BAD" }
-func (b *badMsg) Validate() error                                           { return nil }
+func (b *badMsg) MessageType() string { return "BAD" }
+func (b *badMsg) Validate() error     { return nil }
 func (b *badMsg) MarshalXML(_ *xml.Encoder, _ xml.StartElement) error {
 	return errors.New("intentional xml marshal error")
 }
