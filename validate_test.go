@@ -70,7 +70,7 @@ func TestValidatePeriod(t *testing.T) {
 		want  bool
 	}{
 		{"2026-01-01", "2026-12-31", true},
-		{"2026-04-12", "2026-04-12", true}, // same day is valid
+		{"2026-04-12", "2026-04-12", true},  // same day is valid
 		{"2026-12-31", "2026-01-01", false}, // end before begin
 		{"2026-01-01", "not-a-date", false},
 		{"not-a-date", "2026-01-01", false},
